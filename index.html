@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShipShop| Belanja Gadget Modern</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Ship<span>Shop</span></h1>
+             <div class="nav-menu">
+    <a href="#" onclick="filterCategory('all')">Beranda</a>
+    <a href="#" onclick="filterCategory('produk')">Produk</a>
+    <a href="#" onclick="filterCategory('promo')">Promo</a>
+</div>
+<div class="search-box">
+    <input type="text" id="search-input" placeholder="Cari produk..." onkeyup="searchProduct()">
+    <i class="fas fa-search"></i>
+</div>
+            <div class="cart-icon" id="cart-btn">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+       <h2 class="hero-text">
+    <span>Koleksi Gadget Terbaru 2026</span>
+    <span>Diskon Besar Hingga 50%</span>
+    <span>Gratis Ongkir Seluruh Indonesia</span>
+    </h2>
+    <p>Produk pilihan untuk kamu yang spesial</p>
+    </header>
+
+<section class="category-section">
+    <div class="subcategory-container" id="subcategory"></div>
+</section>
+
+    <main class="container">
+        <div id="promo-display"></div>
+<div class="product-grid" id="product-display"></div>
+    </main>
+
+    <div class="cart-modal" id="cart-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Keranjang Belanja</h3>
+                <span class="close-btn">&times;</span>
+            </div>
+            <div class="cart-body" id="cart-items">
+                <p class="empty-msg">Keranjang masih kosong.</p>
+            </div>
+            <div class="modal-footer">
+                <div class="total-price">Total: Rp <span id="total-amount">0</span></div>
+                <button class="checkout-btn" onclick="checkout()">Bayar Sekarang</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        
+        <div class="footer-col">
+            <h3>ShipShop</h3>
+            <p>Platform belanja gadget terpercaya dengan harga terbaik dan kualitas terjamin.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Menu</h4>
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Produk</a></li>
+                <li><a href="#">Promo</a></li>
+                <li><a href="#">Kontak</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Bantuan</h4>
+            <ul>
+                <li><a href="#">Cara Belanja</a></li>
+                <li><a href="#">Pengiriman</a></li>
+                <li><a href="#">Kebijakan</a></li>
+                <li><a href="#">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Follow Kami</h4>
+            <div class="socials">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-whatsapp"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 ShipShop. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
